@@ -1,8 +1,8 @@
 {
- "zaman": "2026-11-29T05:24+00:00",
+ "zaman": "2026-11-29T17:08+00:00",
  "kanal": "Tuzak Soru",
  "abone": 5,
- "toplam_izlenme": 5314,
+ "toplam_izlenme": 5318,
  "video_sayisi": 4,
  "analytics_var": true,
  "videolar": [
@@ -12,7 +12,7 @@
    "yayin": "2026-11-26T16:00:03Z",
    "durum": "public",
    "sure": "PT27S",
-   "izlenme": 1250,
+   "izlenme": 1251,
    "begeni": 4,
    "yorum": 1,
    "analytics": {
@@ -31,7 +31,7 @@
    "yayin": "2026-11-25T16:00:12Z",
    "durum": "public",
    "sure": "PT22S",
-   "izlenme": 1597,
+   "izlenme": 1602,
    "begeni": 5,
    "yorum": 1,
    "analytics": {
