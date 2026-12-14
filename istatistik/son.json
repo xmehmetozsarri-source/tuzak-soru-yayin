@@ -1,8 +1,8 @@
 {
- "zaman": "2026-12-13T06:29+00:00",
+ "zaman": "2026-12-14T06:31+00:00",
  "kanal": "Tuzak Soru",
  "abone": 5,
- "toplam_izlenme": 5365,
+ "toplam_izlenme": 5367,
  "video_sayisi": 4,
  "analytics_var": true,
  "videolar": [
@@ -31,11 +31,11 @@
    "yayin": "2026-11-25T16:00:12Z",
    "durum": "public",
    "sure": "PT22S",
-   "izlenme": 1632,
+   "izlenme": 1634,
    "begeni": 6,
    "yorum": 1,
    "analytics": {
-    "views": 1626,
+    "views": 1629,
     "estimatedMinutesWatched": 233,
     "averageViewDuration": 15,
     "averageViewPercentage": 70.96,
